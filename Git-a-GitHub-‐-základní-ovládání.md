@@ -22,5 +22,13 @@
 - `git config --global --unset user.name`
 - `git config --global --unset user.email`
 
+### Konfigurace pro školní počítače (copy paste)
+- `git config --global --unset user.name`
+- `git config --global --unset user.email`
+- `git config user.name "Lukas Moravec"`
+- `git config user.email "lukas.moravec@tul.cz"`
+- `git config user.name`
+- `git config user.email`
+
 ## Git cheet sheet
 https://education.github.com/git-cheat-sheet-education.pdf
